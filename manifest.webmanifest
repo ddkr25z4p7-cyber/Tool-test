@@ -1,0 +1,15 @@
+{
+  "name": "工作台｜待辦・估價・收款・工期",
+  "short_name": "工作台",
+  "description": "現場工程離線工作台：客戶待辦、估價單、收款、工期排程、備份。",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d1b2a",
+  "theme_color": "#17324d",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
